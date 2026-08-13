@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Tasdiqlash | PlayStation Club</title>
+
+    <link rel="stylesheet" href="css/verify.css">
+</head>
+
+<body>
+
+    <!-- Background effects -->
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+
+    <main class="verify-page">
+
+        <div class="verify-card">
+
+            <!-- Logo -->
+            <a href="index.html" class="logo">
+                <span>🎮</span>
+                PLAYSTATION
+                <strong>CLUB</strong>
+            </a>
+
+
+            <!-- Icon -->
+            <div class="sms-icon">
+                📱
+            </div>
+
+
+            <!-- Title -->
+            <div class="verify-title">
+
+                <h1>Kodni kiriting</h1>
+
+                <p>
+                    Telefon raqamingizga yuborilgan
+                    6 xonali SMS kodni kiriting.
+                </p>
+
+            </div>
+
+
+            <!-- Phone -->
+            <div class="phone-number">
+                +998  *  
+            </div>
+
+
+            <!-- OTP -->
+            <form id="verifyForm">
+
+                <div class="otp-container">
+
+                    <input
+                        type="text"
+                        maxlength="1"
+                        inputmode="numeric"
+                        class="otp-input"
+                        autocomplete="one-time-code"
+                    >
+
+                    <input
+                        type="text"
+                        maxlength="1"
+                        inputmode="numeric"
+                        class="otp-input"
+                    >
+
+                    <input
+                        type="text"
+                        maxlength="1"
+                        inputmode="numeric"
+                        class="otp-input"
+                    >
+
+                    <input
+                        type="text"
+                        maxlength="1"
+                        inputmode="numeric"
+                        class="otp-input"
+                    >
+
+                    <input
+                        type="text"
+                        maxlength="1"
+                        inputmode="numeric"
+                        class="otp-input"
+                    >
+
+                    <input
+                        type="text"
+                        maxlength="1"
+                        inputmode="numeric"
+                        class="otp-input"
+                    >
+
+                </div>
+
+
+                <button
+                    type="submit"
+                    class="verify-btn"
+                >
+                    Tasdiqlash
+                    <span>→</span>
+                </button>
+
+            </form>
+
+
+            <!-- Timer -->
+            <div class="resend-area">
+
+                <p>
+                    Kod kelmadimi?
+                </p>
+
+                <button
+                    type="button"
+                    id="resendBtn"
+                    disabled
+                >
+                    Qayta yuborish
+                    <span id="timer">60</span>
+                </button>
+
+            </div>
+
+
+            <!-- Change number -->
+            <a href="login.html" class="change-number">
+                ← Telefon raqamini o‘zgartirish
+            </a>
+
+        </div>
+
+    </main>
+
+
+    <script src="js/verify.js"></script>
+
+</body>
+</html>

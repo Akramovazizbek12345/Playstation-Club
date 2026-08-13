@@ -1,0 +1,851 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+
+    background: #05050a;
+
+    color: #fff;
+
+    font-family: Arial, sans-serif;
+
+    overflow-x: hidden;
+}
+
+
+/* =========================
+   BACKGROUND
+========================= */
+
+.bg-glow {
+    position: fixed;
+
+    width: 400px;
+    height: 400px;
+
+    border-radius: 50%;
+
+    filter: blur(130px);
+
+    opacity: .2;
+
+    pointer-events: none;
+
+    z-index: -1;
+}
+
+.glow-one {
+    top: -200px;
+    left: -150px;
+
+    background: #7c3cff;
+}
+
+.glow-two {
+    right: -200px;
+    bottom: -150px;
+
+    background: #00c8ff;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.promo-header {
+    position: sticky;
+
+    top: 0;
+
+    z-index: 100;
+
+    height: 75px;
+
+    padding: 0 7%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    background:
+        rgba(5,5,10,.82);
+
+    border-bottom:
+        1px solid rgba(255,255,255,.07);
+
+    backdrop-filter: blur(20px);
+}
+
+.logo {
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    color: #fff;
+
+    text-decoration: none;
+
+    font-size: 17px;
+
+    font-weight: 800;
+}
+
+.logo span {
+    font-size: 25px;
+}
+
+.logo strong {
+    color: #7c3cff;
+}
+
+.header-right {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+}
+
+.coin-balance {
+    padding: 10px 15px;
+
+    border-radius: 30px;
+
+    background:
+        rgba(255,200,50,.07);
+
+    border: 1px solid
+        rgba(255,200,50,.12);
+
+    color: #ffd65a;
+
+    font-size: 13px;
+
+    font-weight: 700;
+}
+
+.profile-btn {
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 12px;
+
+    background:
+        rgba(255,255,255,.05);
+
+    color: white;
+
+    text-decoration: none;
+}
+
+
+/* =========================
+   CONTAINER
+========================= */
+
+.promo-container {
+    width: min(850px, 92%);
+
+    margin: auto;
+
+    padding: 65px 0 90px;
+}
+
+
+/* =========================
+   TITLE
+========================= */
+
+.promo-title {
+    text-align: center;
+
+    margin-bottom: 35px;
+}
+
+.promo-icon {
+    width: 80px;
+    height: 80px;
+
+    margin: 0 auto 20px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 24px;
+
+    background:
+        rgba(124,60,255,.1);
+
+    border: 1px solid
+        rgba(124,60,255,.2);
+
+    font-size: 35px;
+
+    animation: floatIcon 3s ease-in-out infinite;
+}
+
+@keyframes floatIcon {
+
+    0%, 100% {
+        transform: translateY(0)
+                   rotate(0deg);
+    }
+
+    50% {
+        transform: translateY(-7px)
+                   rotate(3deg);
+    }
+
+}
+
+.promo-title > span {
+    color: #8d68ed;
+
+    font-size: 10px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.5px;
+}
+
+.promo-title h1 {
+    font-size: 42px;
+
+    margin: 12px 0;
+}
+
+.promo-title h1 strong {
+    color: #8c63ef;
+}
+
+.promo-title p {
+    color: #777;
+
+    font-size: 14px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================
+   PROMO CARD
+========================= */
+
+.promo-card {
+    padding: 32px;
+
+    border-radius: 23px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(124,60,255,.1),
+            rgba(255,255,255,.03)
+        );
+
+    border: 1px solid
+        rgba(124,60,255,.2);
+
+    box-shadow:
+        0 25px 80px
+        rgba(0,0,0,.25);
+}
+
+.card-header {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    margin-bottom: 25px;
+}
+
+.small-label {
+    display: block;
+
+    color: #8c68ee;
+
+    font-size: 9px;
+
+    letter-spacing: 1.5px;
+
+    font-weight: 800;
+
+    margin-bottom: 6px;
+}
+
+.card-header h2 {
+    font-size: 21px;
+}
+
+.bonus {
+    padding: 9px 14px;
+
+    border-radius: 30px;
+
+    background:
+        rgba(255,200,50,.08);
+
+    color: #ffd65a;
+
+    font-size: 12px;
+
+    font-weight: 800;
+}
+
+
+/* =========================
+   INPUT
+========================= */
+
+.promo-card label {
+    display: block;
+
+    color: #999;
+
+    font-size: 12px;
+
+    margin-bottom: 8px;
+}
+
+.input-wrapper {
+    display: flex;
+ align-items: center;
+
+    gap: 10px;
+
+    height: 58px;
+
+    padding: 0 16px;
+
+    border-radius: 13px;
+
+    background:
+        rgba(0,0,0,.25);
+
+    border: 1px solid
+        rgba(255,255,255,.08);
+
+    transition: .3s;
+}
+
+.input-wrapper:focus-within {
+    border-color: #7c3cff;
+
+    box-shadow:
+        0 0 0 4px
+        rgba(124,60,255,.08);
+}
+
+.input-wrapper span {
+    font-size: 18px;
+}
+
+.input-wrapper input {
+    width: 100%;
+
+    border: none;
+
+    outline: none;
+
+    background: transparent;
+
+    color: white;
+
+    font-size: 15px;
+
+    font-weight: 700;
+
+    letter-spacing: 1px;
+
+    text-transform: uppercase;
+}
+
+.input-wrapper input::placeholder {
+    color: #444;
+
+    font-weight: normal;
+}
+
+
+/* =========================
+   BUTTON
+========================= */
+
+.activate-btn {
+    width: 100%;
+
+    height: 55px;
+
+    margin-top: 14px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #7c3cff,
+            #5421d4
+        );
+
+    color: white;
+
+    font-size: 14px;
+
+    font-weight: 800;
+
+    cursor: pointer;
+
+    transition: .3s;
+}
+
+.activate-btn span {
+    margin-left: 8px;
+
+    transition: .3s;
+}
+
+.activate-btn:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 15px 40px
+        rgba(124,60,255,.3);
+}
+
+.activate-btn:hover span {
+    margin-left: 14px;
+}
+
+
+/* =========================
+   MESSAGE
+========================= */
+
+.promo-message {
+    max-height: 0;
+
+    overflow: hidden;
+
+    opacity: 0;
+
+    margin-top: 0;
+
+    padding: 0;
+
+    border-radius: 12px;
+
+    font-size: 12px;
+
+    transition: .4s;
+}
+
+.promo-message.show {
+    max-height: 100px;
+
+    opacity: 1;
+
+    margin-top: 15px;
+
+    padding: 14px;
+}
+
+.promo-message.error {
+    background:
+        rgba(255,70,90,.08);
+
+    border: 1px solid
+        rgba(255,70,90,.15);
+
+    color: #ff7180;
+}
+
+.promo-message.success {
+    background:
+        rgba(50,220,130,.07);
+
+    border: 1px solid
+        rgba(50,220,130,.15);
+
+    color: #58d995;
+}
+
+
+/* =========================
+   HOW IT WORKS
+========================= */
+
+.how-section {
+    margin-top: 65px;
+}
+
+.section-title {
+    text-align: center;
+
+    margin-bottom: 25px;
+}
+
+.section-title > span {
+    color: #8060dc;
+
+    font-size: 9px;
+
+    letter-spacing: 1.5px;
+
+    font-weight: 800;
+}
+
+.section-title h2 {
+    font-size: 25px;
+
+    margin-top: 8px;
+}
+
+.steps {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 14px;
+}
+
+.step {
+    position: relative;
+
+    padding: 25px 20px;
+
+    text-align: center;
+
+    border-radius: 17px;
+
+    background:
+        rgba(255,255,255,.025);
+
+    border: 1px solid
+        rgba(255,255,255,.06);
+
+    transition: .3s;
+}
+
+.step:hover {
+    transform: translateY(-5px);
+
+    border-color:
+        rgba(124,60,255,.25);
+}
+
+.step-number {
+    position: absolute;
+
+    top: 12px;
+    right: 14px;
+
+    color: #333;
+
+    font-size: 9px;
+
+    font-weight: 800;
+}
+
+.step-icon {
+    font-size: 27px;
+
+    margin-bottom: 15px;
+}
+
+.step h3 {
+    font-size: 13px;
+
+    margin-bottom: 7px;
+}
+
+.step p {
+    color: #666;
+
+    font-size: 10px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================
+   SECURITY
+========================= */
+
+.security-box {
+    display: flex;
+
+    gap: 15px;
+
+    margin-top: 25px;
+
+    padding: 20px;
+
+    border-radius: 16px;
+
+    background:
+        rgba(50,220,130,.035);
+
+    border: 1px solid
+        rgba(50,220,130,.1);
+}
+
+.security-box > span {
+    font-size: 22px;
+}
+
+.security-box h3 {
+    font-size: 12px;
+
+    margin-bottom: 6px;
+}
+
+.security-box p {
+    color: #666;
+
+    font-size: 10px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================
+   BACK
+========================= */
+
+.back-profile {
+    display: block;
+
+    margin-top: 30px;
+
+    color: #8060dc;
+
+    text-align: center;
+
+    text-decoration: none;
+
+    font-size: 12px;
+}
+
+
+/* =========================
+   SUCCESS OVERLAY
+========================= */
+
+.success-overlay {
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 500;
+
+    display: flex;
+ align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+
+    background:
+        rgba(0,0,0,.75);
+
+    backdrop-filter: blur(10px);
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    transition: .3s;
+}
+
+.success-overlay.show {
+    opacity: 1;
+
+    visibility: visible;
+}
+
+.success-card {
+    width: 100%;
+
+    max-width: 350px;
+
+    padding: 35px;
+
+    text-align: center;
+
+    border-radius: 24px;
+
+    background: #111018;
+
+    border: 1px solid
+        rgba(255,255,255,.08);
+
+    transform: scale(.8);
+
+    transition: .35s;
+}
+
+.success-overlay.show
+.success-card {
+    transform: scale(1);
+}
+
+.success-icon {
+    width: 75px;
+    height: 75px;
+
+    margin: 0 auto 20px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background:
+        rgba(50,220,130,.1);
+
+    border: 1px solid
+        rgba(50,220,130,.2);
+
+    color: #55dc91;
+
+    font-size: 38px;
+
+    animation:
+        successPop .5s ease;
+}
+
+@keyframes successPop {
+
+    0% {
+        transform: scale(.4);
+    }
+
+    70% {
+        transform: scale(1.15);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+
+}
+
+.success-card h2 {
+    font-size: 23px;
+
+    margin-bottom: 8px;
+}
+
+.success-card p {
+    color: #777;
+
+    font-size: 12px;
+}
+
+.coins-earned {
+    color: #ffd65a;
+
+    font-size: 32px;
+
+    font-weight: 800;
+
+    margin: 20px 0;
+}
+
+.success-card button {
+    width: 100%;
+
+    height: 47px;
+
+    border: none;
+
+    border-radius: 11px;
+
+    background: #7c3cff;
+
+    color: white;
+
+    font-weight: 700;
+
+    cursor: pointer;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 700px) {
+
+    .promo-container {
+        padding-top: 45px;
+    }
+
+    .promo-title h1 {
+        font-size: 34px;
+    }
+
+    .steps {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    .promo-header {
+        padding: 0 4%;
+    }
+
+    .logo {
+        font-size: 13px;
+    }
+
+    .coin-balance {
+        padding: 8px 11px;
+
+        font-size: 11px;
+    }
+
+    .profile-btn {
+        width: 38px;
+        height: 38px;
+    }
+
+    .promo-card {
+        padding: 24px 20px;
+    }
+
+    .card-header {
+        align-items: flex-start;
+
+        gap: 10px;
+    }
+
+    .bonus {
+        font-size: 10px;
+    }
+
+}

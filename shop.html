@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>O‘yin vaqti | PlayStation Club</title>
+
+    <link rel="stylesheet" href="css/shop.css">
+</head>
+
+<body>
+
+    <!-- Background -->
+    <div class="bg-glow glow-one"></div>
+    <div class="bg-glow glow-two"></div>
+
+
+    <!-- HEADER -->
+
+    <header class="shop-header">
+
+        <a href="profile.html" class="logo">
+            <span>🎮</span>
+            PLAYSTATION
+            <strong>CLUB</strong>
+        </a>
+
+        <div class="header-right">
+
+            <div class="coin-balance">
+                🪙
+                <span id="headerCoins">120</span>
+            </div>
+
+            <a href="profile.html" class="profile-btn">
+                👤
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- MAIN -->
+
+    <main class="shop-container">
+
+
+        <!-- TITLE -->
+
+        <section class="shop-title">
+
+            <span>🎮 PLAYSTATION TIME</span>
+
+            <h1>
+                O‘yin vaqtini
+                <strong>tanlang</strong>
+            </h1>
+
+            <p>
+                Tanglaringizni PlayStation o‘yin vaqtiga
+                almashtiring.
+            </p>
+
+        </section>
+
+
+        <!-- BALANCE -->
+
+        <section class="balance-box">
+
+            <div class="balance-icon">
+                🪙
+            </div>
+
+            <div>
+
+                <p>
+                    Sizning balansingiz
+                </p>
+
+                <h2>
+                    <span id="userCoins">120</span>
+                    <small>tanga</small>
+                </h2>
+
+            </div>
+
+            <a
+                href="promo.html"
+                class="promo-link"
+            >
+                🎟️ Tanga olish
+            </a>
+
+        </section>
+
+
+        <!-- GAME OPTIONS -->
+
+        <section class="game-options">
+
+
+            <!-- 1 HOUR -->
+
+            <div
+                class="game-card"
+                data-hours="1"
+                data-price="100"
+            >
+
+                <div class="card-top">
+
+                    <div class="game-icon">
+                        🎮
+                    </div>
+
+                    <span class="time">
+                        60 MIN
+                    </span>
+
+                </div>
+
+                <h2>
+                    1 SOAT
+                </h2>
+
+                <p>
+                    PlayStation o‘yin vaqti
+                </p>
+
+                <div class="price">
+                    100 🪙
+                </div>
+
+                <button class="buy-btn">
+                    Sotib olish
+                    <span>→</span>
+                </button>
+
+            </div>
+
+
+            <!-- 2 HOURS -->
+
+            <div
+                class="game-card featured"
+                data-hours="2"
+                data-price="160"
+            >
+
+                <div class="popular">
+                    ENG OMMABOP
+                </div>
+
+                <div class="card-top">
+
+                    <div class="game-icon">
+                        ⚡
+                    </div>
+
+                    <span class="time">
+                        120 MIN
+                    </span>
+
+                </div>
+
+                <h2>
+                    2 SOAT
+                </h2>
+
+                <p>
+                    PlayStation o‘yin vaqti
+                </p>
+
+                <div class="price">
+                    160 🪙
+                </div>
+
+                <button class="buy-btn">
+                    Sotib olish
+                    <span>→</span>
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- INFO -->
+
+        <section class="info-section">
+
+            <div class="info-card">
+                <span>💡</span>
+
+                <div>
+                    <h3>
+                        Qanday ishlaydi?
+                    </h3>
+ <p>
+                        Kerakli o‘yin vaqtini tanlang.
+                        Tangalaringiz tekshiriladi va
+                        xarid tasdiqlangandan keyin
+                        o‘yin uchun kod beriladi.
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="info-card">
+                <span>🔐</span>
+
+                <div>
+                    <h3>
+                        Xavfsiz tizim
+                    </h3>
+
+                    <p>
+                        Xaridlar tarixda saqlanadi.
+                        Bir xil kodni qayta ishlatish
+                        mumkin bo‘lmaydi.
+                    </p>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- HISTORY -->
+
+        <a
+            href="history.html"
+            class="history-link"
+        >
+            📜 Xaridlar tarixini ko‘rish →
+        </a>
+
+    </main>
+
+
+    <!-- PURCHASE MODAL -->
+
+    <div
+        class="modal"
+        id="purchaseModal"
+    >
+
+        <div class="modal-card">
+
+            <button
+                class="close-modal"
+                id="closeModal"
+            >
+                ×
+            </button>
+
+            <div class="modal-icon">
+                🎮
+            </div>
+
+            <h2>
+                Xaridni tasdiqlash
+            </h2>
+
+            <p>
+                Siz
+                <strong id="selectedTime">
+                    1 soat
+                </strong>
+                o‘yin vaqtini tanladingiz.
+            </p>
+
+            <div class="modal-price">
+                <span id="selectedPrice">
+                    100
+                </span>
+                🪙
+            </div>
+
+            <div class="modal-balance">
+                Balansingiz:
+                <strong>
+                    <span id="modalBalance">
+                        120
+                    </span>
+                    🪙
+                </strong>
+            </div>
+
+            <button
+                id="confirmPurchase"
+                class="confirm-btn"
+            >
+                Tasdiqlash
+            </button>
+
+            <button
+                id="cancelPurchase"
+                class="cancel-btn"
+            >
+                Bekor qilish
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="js/shop.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,289 @@
+ <!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Panel | PlayStation Club</title>
+
+    <link rel="stylesheet" href="../css/admin.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+
+<body>
+
+<div class="admin-layout">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <a href="index.html" class="admin-logo">
+            🎮 PLAYSTATION
+            <span>ADMIN</span>
+        </a>
+
+        <nav>
+
+            <a href="index.html" class="active">
+                📊 Dashboard
+            </a>
+
+            <a href="users.html">
+                👥 Foydalanuvchilar
+            </a>
+
+            <a href="promo.html">
+                🎟️ Promo-kodlar
+            </a>
+
+            <a href="games.html">
+                🎮 O‘yinlar
+            </a>
+
+            <a href="tournaments.html">
+                🏆 Turnirlar
+            </a>
+
+            <a href="admins.html">
+                🛡️ Adminlar
+            </a>
+
+            <a href="settings.html">
+                ⚙️ Sozlamalar
+            </a>
+
+        </nav>
+
+        <a href="../index.html" class="back-site">
+            ← Saytga qaytish
+        </a>
+
+    </aside>
+
+
+    <!-- MAIN -->
+
+    <main class="admin-main">
+
+        <header class="admin-header">
+
+            <div>
+                <span>ADMIN PANEL</span>
+
+                <h1>
+                    Dashboard
+                </h1>
+            </div>
+
+            <div class="admin-user">
+                🛡️ Admin
+            </div>
+
+        </header>
+
+
+        <!-- STATISTICS -->
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+
+                <span>
+                    👥 FOYDALANUVCHILAR
+                </span>
+
+                <strong id="usersCount">
+                    0
+                </strong>
+
+                <small>
+                    Jami foydalanuvchilar
+                </small>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <span>
+                    🟢 FAOL
+                </span>
+
+                <strong id="activeUsers">
+                    0
+                </strong>
+
+                <small>
+                    Hozir faol
+                </small>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <span>
+                    🪙 TANGALAR
+                </span>
+
+                <strong id="coinsCount">
+                    0
+                </strong>
+
+                <small>
+                    Umumiy balans
+                </small>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <span>
+                    🎮 O‘YINLAR
+                </span>
+
+                <strong id="gamesCount">
+                    2
+                </strong>
+
+                <small>
+                    PlayStation
+                </small>
+
+            </div>
+
+        </section>
+
+
+        <!-- QUICK ACTIONS -->
+
+        <section class="admin-section">
+
+            <div class="section-heading">
+
+                <div>
+                    <span>
+                        BOSHQARUV
+                    </span>
+
+                    <h2>
+                        Tezkor amallar
+                    </h2>
+                </div>
+
+            </div>
+
+
+            <div class="quick-grid">
+
+                <a href="users.html">
+                    👥
+                    <strong>
+                        Foydalanuvchilar
+                    </strong>
+                    <small>
+                        Ko‘rish va qidirish
+                    </small>
+                </a>
+
+
+                <a href="promo.html">
+                    🎟️
+                    <strong>
+                        Promo-kod yaratish
+                    </strong>
+                    <small>
+                        Yangi promo-kod
+                    </small>
+                </a>
+ <a href="games.html">
+                    🎮
+                    <strong>
+                        O‘yinlar
+                    </strong>
+                    <small>
+                        Konsollarni boshqarish
+                    </small>
+                </a>
+
+
+                <a href="tournaments.html">
+                    🏆
+                    <strong>
+                        Turnir yaratish
+                    </strong>
+                    <small>
+                        Yangi turnir
+                    </small>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- RECENT USERS -->
+
+        <section class="admin-section">
+
+            <div class="section-heading">
+
+                <div>
+                    <span>
+                        SO‘NGGI
+                    </span>
+
+                    <h2>
+                        Foydalanuvchilar
+                    </h2>
+                </div>
+
+                <a href="users.html">
+                    Barchasini ko‘rish →
+                </a>
+
+            </div>
+
+
+            <div class="table-wrapper">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+                            <th>Ism</th>
+                            <th>Telefon</th>
+                            <th>Tangalar</th>
+                            <th>Holat</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="recentUsers">
+
+                        <tr>
+                            <td colspan="4">
+                                Hozircha ma’lumot yo‘q
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<script src="../js/admin/dashboard.js"></script>
+
+</body>
+</html>

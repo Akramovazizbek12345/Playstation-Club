@@ -1,0 +1,912 @@
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+
+    background: #05050a;
+
+    color: #fff;
+
+    font-family: Arial, sans-serif;
+
+    overflow-x: hidden;
+}
+
+
+/* =========================
+   BACKGROUND
+========================= */
+
+.bg-glow {
+    position: fixed;
+
+    width: 400px;
+    height: 400px;
+
+    border-radius: 50%;
+
+    filter: blur(130px);
+
+    opacity: .2;
+
+    pointer-events: none;
+
+    z-index: -1;
+}
+
+.glow-one {
+    top: -200px;
+    left: -150px;
+
+    background: #7c3cff;
+}
+
+.glow-two {
+    right: -200px;
+    bottom: 0;
+
+    background: #00c8ff;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.profile-header {
+    position: sticky;
+
+    top: 0;
+
+    z-index: 100;
+
+    height: 75px;
+
+    padding: 0 7%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    background: rgba(5, 5, 10, .8);
+
+    border-bottom: 1px solid
+        rgba(255, 255, 255, .08);
+
+    backdrop-filter: blur(20px);
+}
+
+.logo {
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    color: #fff;
+
+    text-decoration: none;
+
+    font-size: 17px;
+
+    font-weight: 800;
+}
+
+.logo span {
+    font-size: 25px;
+}
+
+.logo strong {
+    color: #7c3cff;
+}
+
+
+/* =========================
+   NAV
+========================= */
+
+.desktop-nav {
+    display: flex;
+
+    gap: 28px;
+}
+
+.desktop-nav a {
+    color: #777;
+
+    text-decoration: none;
+
+    font-size: 13px;
+
+    transition: .3s;
+}
+
+.desktop-nav a:hover,
+.desktop-nav a.active {
+    color: #fff;
+}
+
+.desktop-nav a.active {
+    position: relative;
+}
+
+.desktop-nav a.active::after {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    right: 0;
+
+    bottom: -9px;
+
+    height: 2px;
+
+    border-radius: 5px;
+
+    background: #7c3cff;
+}
+
+
+/* =========================
+   MENU
+========================= */
+
+.menu-btn {
+    display: none;
+
+    width: 42px;
+    height: 42px;
+
+    border: 1px solid
+        rgba(255,255,255,.1);
+
+    border-radius: 10px;
+
+    background: rgba(255,255,255,.04);
+
+    color: #fff;
+
+    font-size: 20px;
+
+    cursor: pointer;
+}
+
+.mobile-menu {
+    display: none;
+}
+
+
+/* =========================
+   CONTAINER
+========================= */
+
+.profile-container {
+    width: min(1150px, 90%);
+
+    margin: auto;
+
+    padding: 55px 0 80px;
+}
+
+
+/* =========================
+   WELCOME
+========================= */
+
+.welcome {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    margin-bottom: 30px;
+}
+
+.small-label {
+    display: block;
+
+    color: #8051ff;
+
+    font-size: 10px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.5px;
+
+    margin-bottom: 8px;
+}
+
+.welcome h1 {
+    font-size: 36px;
+
+    margin-bottom: 8px;
+}
+
+.welcome h1 span {
+    color: #9c79ff;
+}
+
+.welcome p {
+    color: #777;
+
+    font-size: 14px;
+}
+
+.online-status {
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    padding: 9px 14px;
+
+    border-radius: 30px;
+
+    background: rgba(50, 255, 150, .05);
+
+    border: 1px solid
+        rgba(50, 255, 150, .1);
+
+    color: #73d9a2;
+
+    font-size: 12px;
+}
+
+.online-status span {
+    width: 7px;
+    height: 7px;
+
+    border-radius: 50%;
+
+    background: #3ddc84;
+
+    box-shadow: 0 0 10px #3ddc84;
+}
+
+
+/* =========================
+   BALANCE
+========================= */
+
+.balance-card {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 28px 32px;
+
+    margin-bottom: 65px;
+
+    border-radius: 22px;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(124,60,255,.16),
+            rgba(255,255,255,.035)
+        );
+
+    border: 1px solid
+        rgba(124,60,255,.2);
+
+    box-shadow:
+        0 20px 70px rgba(0,0,0,.2);
+}
+
+.balance-content {
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+}
+
+.coin-icon {
+    width: 65px;
+    height: 65px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 18px;
+
+    background: rgba(255,200,50,.08);
+
+    font-size: 30px;
+ animation: coinFloat 3s ease-in-out infinite;
+}
+
+@keyframes coinFloat {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-5px);
+    }
+}
+
+.balance-content p {
+    color: #777;
+
+    font-size: 13px;
+
+    margin-bottom: 4px;
+}
+
+.balance-content h2 {
+    font-size: 32px;
+}
+
+.add-coin-btn {
+    padding: 12px 20px;
+
+    border-radius: 11px;
+
+    background: #7c3cff;
+
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    transition: .3s;
+}
+
+.add-coin-btn:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 10px 30px
+        rgba(124,60,255,.35);
+}
+
+
+/* =========================
+   SECTIONS
+========================= */
+
+.section {
+    margin-bottom: 70px;
+}
+
+.section-heading {
+    display: flex;
+
+    align-items: end;
+
+    justify-content: space-between;
+
+    margin-bottom: 25px;
+}
+
+.section-heading h2 {
+    font-size: 25px;
+}
+
+.view-all {
+    color: #8e68ef;
+
+    text-decoration: none;
+
+    font-size: 12px;
+}
+
+
+/* =========================
+   ACTIONS
+========================= */
+
+.action-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 16px;
+}
+
+.action-card {
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    min-height: 145px;
+
+    padding: 22px;
+
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 19px;
+
+    border: 1px solid
+        rgba(255,255,255,.07);
+
+    background: rgba(255,255,255,.035);
+
+    transition: .35s;
+
+    overflow: hidden;
+}
+
+.action-card::before {
+    content: "";
+
+    position: absolute;
+
+    width: 100px;
+    height: 100px;
+
+    right: -40px;
+    bottom: -50px;
+
+    border-radius: 50%;
+
+    background: #7c3cff;
+
+    filter: blur(50px);
+
+    opacity: .15;
+}
+
+.action-card:hover {
+    transform: translateY(-7px);
+
+    border-color:
+        rgba(124,60,255,.35);
+
+    background:
+        rgba(124,60,255,.07);
+}
+
+.action-icon {
+    min-width: 55px;
+    height: 55px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 15px;
+
+    background: rgba(124,60,255,.1);
+
+    font-size: 25px;
+}
+
+.action-card h3 {
+    font-size: 15px;
+
+    margin-bottom: 7px;
+}
+
+.action-card p {
+    color: #777;
+
+    font-size: 11px;
+
+    line-height: 1.5;
+}
+
+.action-arrow {
+    margin-left: auto;
+
+    color: #8c65ed;
+
+    font-size: 20px;
+}
+
+
+/* =========================
+   GAME CARDS
+========================= */
+
+.game-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 18px;
+}
+
+.game-time-card {
+    position: relative;
+
+    text-align: center;
+
+    padding: 35px;
+
+    border-radius: 20px;
+
+    border: 1px solid
+        rgba(255,255,255,.07);
+
+    background:
+        rgba(255,255,255,.03);
+
+    transition: .3s;
+}
+
+.game-time-card:hover {
+    transform: translateY(-6px);
+
+    border-color:
+        rgba(124,60,255,.4);
+}
+
+.game-time-card.featured {
+    border-color:
+        rgba(124,60,255,.4);
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(124,60,255,.09),
+            rgba(255,255,255,.03)
+        );
+}
+
+.popular-tag {
+    position: absolute;
+
+    top: 14px;
+    right: 14px;
+
+    padding: 5px 9px;
+
+    border-radius: 20px;
+
+    background: #7c3cff;
+
+    font-size: 8px;
+
+    font-weight: 800;
+}
+
+.time-icon {
+    font-size: 38px;
+
+    margin-bottom: 15px;
+}
+
+.game-time-card h3 {
+    font-size: 20px;
+}
+
+.time-price {
+    color: #a47cff;
+
+    font-size: 27px;
+
+    font-weight: 800;
+
+    margin: 10px 0;
+}
+
+.game-time-card p {
+    color: #666;
+
+    font-size: 12px;
+
+    margin-bottom: 20px;
+}
+
+.buy-btn {
+    width: 100%;
+
+    height: 45px;
+
+    border: 1px solid
+        rgba(255,255,255,.08);
+
+    border-radius: 10px;
+
+    background: #14111b;
+
+    color: white;
+
+    cursor: pointer;
+
+    transition: .3s;
+}
+
+.buy-btn:hover {
+    background: #7c3cff;
+
+    border-color: #7c3cff;
+}
+
+
+/* =========================
+   ACTIVITY
+========================= */
+
+.activity-list {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+}
+ .activity-item {
+    display: flex;
+
+    align-items: center;
+
+    padding: 18px;
+
+    border-radius: 15px;
+
+    border: 1px solid
+        rgba(255,255,255,.06);
+
+    background:
+        rgba(255,255,255,.025);
+}
+
+.activity-icon {
+    width: 40px;
+    height: 40px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 12px;
+
+    margin-right: 14px;
+
+    font-weight: 800;
+}
+
+.activity-icon.green {
+    background: rgba(50,255,150,.08);
+
+    color: #55d991;
+}
+
+.activity-icon.red {
+    background: rgba(255,70,90,.08);
+
+    color: #ff6374;
+}
+
+.activity-info {
+    flex: 1;
+}
+
+.activity-info h3 {
+    font-size: 13px;
+
+    margin-bottom: 5px;
+}
+
+.activity-info p {
+    color: #666;
+
+    font-size: 11px;
+}
+
+.positive {
+    color: #55d991;
+
+    font-size: 13px;
+}
+
+.negative {
+    color: #ff6374;
+
+    font-size: 13px;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.profile-footer {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 25px 7%;
+
+    border-top: 1px solid
+        rgba(255,255,255,.06);
+
+    color: #555;
+
+    font-size: 11px;
+}
+
+.profile-footer a {
+    color: #777;
+
+    text-decoration: none;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+
+    .desktop-nav {
+        display: none;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .mobile-menu {
+        position: fixed;
+
+        top: 75px;
+        right: 5%;
+
+        z-index: 99;
+
+        width: 220px;
+
+        padding: 10px;
+
+        border-radius: 16px;
+
+        background:
+            rgba(15,15,22,.95);
+
+        border: 1px solid
+            rgba(255,255,255,.08);
+
+        backdrop-filter: blur(20px);
+
+        transform:
+            translateY(-10px);
+
+        opacity: 0;
+
+        pointer-events: none;
+
+        transition: .3s;
+    }
+
+    .mobile-menu.show {
+        transform:
+            translateY(0);
+
+        opacity: 1;
+
+        pointer-events: auto;
+    }
+
+    .mobile-menu a {
+        display: block;
+
+        padding: 13px;
+
+        color: #aaa;
+
+        text-decoration: none;
+
+        border-radius: 9px;
+
+        font-size: 13px;
+    }
+
+    .mobile-menu a:hover {
+        background:
+            rgba(124,60,255,.1);
+
+        color: white;
+    }
+
+    .action-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .profile-container {
+        width: 92%;
+
+        padding-top: 35px;
+    }
+
+    .welcome {
+        align-items: flex-start;
+
+        gap: 15px;
+    }
+
+    .welcome h1 {
+        font-size: 27px;
+    }
+
+    .online-status {
+        font-size: 10px;
+
+        padding: 7px 10px;
+    }
+
+    .balance-card {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 20px;
+
+        padding: 23px;
+    }
+
+    .add-coin-btn {
+        width: 100%;
+
+        text-align: center;
+    }
+
+    .game-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2 {
+        font-size: 21px;
+    }
+
+    .profile-footer {
+        flex-direction: column;
+
+        gap: 10px;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .welcome h1 {
+        font-size: 24px;
+    }
+
+    .balance-content h2 {
+        font-size: 27px;
+    }
+
+    .action-card {
+        padding: 18px;
+    }
+
+}

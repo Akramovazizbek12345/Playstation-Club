@@ -1,0 +1,299 @@
+ <!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Promokod | PlayStation Club</title>
+
+    <link rel="stylesheet" href="css/promo.css">
+</head>
+
+<body>
+
+    <div class="bg-glow glow-one"></div>
+    <div class="bg-glow glow-two"></div>
+
+
+    <!-- HEADER -->
+
+    <header class="promo-header">
+
+        <a href="profile.html" class="logo">
+            <span>🎮</span>
+            PLAYSTATION
+            <strong>CLUB</strong>
+        </a>
+
+        <div class="header-right">
+
+            <div class="coin-balance">
+                🪙
+                <span id="headerCoins">120</span>
+            </div>
+
+            <a href="profile.html" class="profile-btn">
+                👤
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- MAIN -->
+
+    <main class="promo-container">
+
+
+        <!-- TITLE -->
+
+        <section class="promo-title">
+
+            <div class="promo-icon">
+                🎟️
+            </div>
+
+            <span>PLAYSTATION CLUB</span>
+
+            <h1>
+                Promokodni
+                <strong>faollashtiring</strong>
+            </h1>
+
+            <p>
+                Admin bergan promokodni kiriting
+                va bonus tangalarni oling.
+            </p>
+
+        </section>
+
+
+        <!-- PROMO CARD -->
+
+        <section class="promo-card">
+
+            <div class="card-header">
+
+                <div>
+                    <span class="small-label">
+                        PROMO CODE
+                    </span>
+
+                    <h2>
+                        Kodni kiriting
+                    </h2>
+                </div>
+
+                <div class="bonus">
+                    +20 🪙
+                </div>
+
+            </div>
+
+
+            <form id="promoForm">
+
+                <label for="promoInput">
+                    Promokod
+                </label>
+
+                <div class="input-wrapper">
+
+                    <span>🎟️</span>
+
+                    <input
+                        type="text"
+                        id="promoInput"
+                        placeholder="Masalan: PLAY20"
+                        maxlength="30"
+                        autocomplete="off"
+                        required
+                    >
+
+                </div>
+
+
+                <button
+                    type="submit"
+                    class="activate-btn"
+                >
+                    Faollashtirish
+                    <span>→</span>
+                </button>
+
+            </form>
+
+
+            <!-- MESSAGE -->
+
+            <div
+                id="promoMessage"
+                class="promo-message"
+            ></div>
+
+        </section>
+
+
+        <!-- HOW IT WORKS -->
+
+        <section class="how-section">
+
+            <div class="section-title">
+                <span>QANDAY ISHLAYDI?</span>
+
+                <h2>
+                    3 ta oddiy qadam
+                </h2>
+            </div>
+
+
+            <div class="steps">
+
+
+                <div class="step">
+
+                    <div class="step-number">
+                        01
+                    </div>
+
+                    <div class="step-icon">
+                        🎟️
+                    </div>
+
+                    <h3>
+                        Kodni oling
+                    </h3>
+
+                    <p>
+                        Admin tomonidan berilgan
+                        promokodni oling.
+                    </p>
+
+                </div>
+
+
+                <div class="step">
+
+                    <div class="step-number">
+                        02
+                    </div>
+
+                    <div class="step-icon">
+                        ⌨️
+                    </div>
+
+                    <h3>
+                        Kodni kiriting
+                    </h3>
+
+                    <p>
+                        Promokodni yuqoridagi
+                        maydonga yozing.
+                    </p>
+
+                </div>
+
+
+                <div class="step">
+ <div class="step-number">
+                        03
+                    </div>
+
+                    <div class="step-icon">
+                        🪙
+                    </div>
+
+                    <h3>
+                        20 tanga oling
+                    </h3>
+
+                    <p>
+                        To‘g‘ri kod uchun
+                        balansingizga bonus qo‘shiladi.
+                    </p>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- SECURITY -->
+
+        <div class="security-box">
+
+            <span>🔐</span>
+
+            <div>
+
+                <h3>
+                    Xavfsiz tizim
+                </h3>
+
+                <p>
+                    Har bir promokod faqat bir marta
+                    ishlatiladi. Kod ishlatilgandan
+                    keyin u sizning hisobingizga
+                    bog‘lanadi.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <a
+            href="profile.html"
+            class="back-profile"
+        >
+            ← Profilga qaytish
+        </a>
+
+    </main>
+
+
+    <!-- SUCCESS ANIMATION -->
+
+    <div
+        class="success-overlay"
+        id="successOverlay"
+    >
+
+        <div class="success-card">
+
+            <div class="success-icon">
+                ✓
+            </div>
+
+            <h2>
+                Muvaffaqiyatli!
+            </h2>
+
+            <p>
+                Promokod faollashtirildi.
+            </p>
+
+            <div class="coins-earned">
+                +20 🪙
+            </div>
+
+            <button id="successClose">
+                Davom etish
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="js/promo.js"></script>
+
+</body>
+</html>

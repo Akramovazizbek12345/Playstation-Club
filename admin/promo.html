@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Promo-kodlar | Admin</title>
+
+<link rel="stylesheet" href="../css/admin.css">
+<link rel="stylesheet" href="../css/responsive.css">
+
+</head>
+
+<body>
+
+<div class="admin-layout">
+
+<aside class="sidebar">
+
+<a href="index.html" class="admin-logo">
+    🎮 PLAYSTATION
+    <span>ADMIN</span>
+</a>
+
+<nav>
+
+<a href="index.html">📊 Dashboard</a>
+<a href="users.html">👥 Foydalanuvchilar</a>
+
+<a href="promo.html" class="active">
+    🎟️ Promo-kodlar
+</a>
+
+<a href="games.html">🎮 O‘yinlar</a>
+<a href="tournaments.html">🏆 Turnirlar</a>
+<a href="admins.html">🛡️ Adminlar</a>
+<a href="settings.html">⚙️ Sozlamalar</a>
+
+</nav>
+
+</aside>
+
+
+<main class="admin-main">
+
+<header class="admin-header">
+
+<div>
+
+<span>PROMO</span>
+
+<h1>
+Promo-kodlar
+</h1>
+
+</div>
+
+</header>
+
+
+<section class="admin-section">
+
+<h2>
+Yangi promo-kod
+</h2>
+
+<div class="form-grid">
+
+<input
+    id="promoCode"
+    placeholder="Masalan: PLAY20"
+>
+
+<input
+    id="promoCoins"
+    type="number"
+    value="20"
+    min="1"
+    placeholder="Tanga"
+/>
+
+<button id="createPromo">
+    + Yaratish
+</button>
+
+</div>
+
+</section>
+
+
+<section class="admin-section">
+
+<h2>
+Mavjud promo-kodlar
+</h2>
+
+<div class="table-wrapper">
+
+<table>
+
+<thead>
+
+<tr>
+<th>Kod</th>
+<th>Tanga</th>
+<th>Holat</th>
+<th>Amal</th>
+</tr>
+
+</thead>
+
+<tbody id="promoTable">
+
+<tr>
+<td colspan="4">
+Hozircha promo-kod yo‘q
+</td>
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</section>
+
+</main>
+
+</div>
+
+
+<script src="../js/admin/promo.js"></script>
+
+</body>
+</html>

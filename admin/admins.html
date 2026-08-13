@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Adminlar | Admin</title>
+
+<link rel="stylesheet" href="../css/admin.css">
+<link rel="stylesheet" href="../css/responsive.css">
+
+</head>
+
+<body>
+
+<div class="admin-layout">
+
+<aside class="sidebar">
+
+<a href="index.html" class="admin-logo">
+🎮 PLAYSTATION
+<span>ADMIN</span>
+</a>
+
+<nav>
+
+<a href="index.html">📊 Dashboard</a>
+<a href="users.html">👥 Foydalanuvchilar</a>
+<a href="promo.html">🎟️ Promo-kodlar</a>
+<a href="games.html">🎮 O‘yinlar</a>
+<a href="tournaments.html">🏆 Turnirlar</a>
+
+<a href="admins.html" class="active">
+🛡️ Adminlar
+</a>
+
+<a href="settings.html">⚙️ Sozlamalar</a>
+
+</nav>
+
+</aside>
+
+
+<main class="admin-main">
+
+<header class="admin-header">
+
+<div>
+
+<span>XAVFSIZLIK</span>
+
+<h1>
+Adminlar
+</h1>
+
+</div>
+
+</header>
+
+
+<section class="admin-section">
+
+<h2>
+Yangi admin qo‘shish
+</h2>
+
+<div class="form-grid">
+
+<input
+    id="adminName"
+    placeholder="Admin ismi"
+>
+
+<input
+    id="adminPhone"
+    placeholder="Telefon raqami"
+>
+
+<select id="adminRole">
+
+<option value="manager">
+Manager
+</option>
+
+<option value="admin">
+Admin
+</option>
+
+</select>
+
+<button id="addAdmin">
+    + Admin qo‘shish
+</button>
+
+</div>
+
+</section>
+
+
+<section class="admin-section">
+
+<h2>
+Adminlar
+</h2>
+
+<div class="table-wrapper">
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Ism</th>
+<th>Telefon</th>
+<th>Rol</th>
+<th>Holat</th>
+
+</tr>
+
+</thead>
+
+<tbody id="adminsTable">
+
+<tr>
+
+<td>
+Asosiy Admin
+</td>
+
+<td>
++998  *  
+</td>
+
+<td>
+Owner
+</td>
+
+<td>
+<span class="status online">
+● Faol
+</span>
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</section>
+
+</main>
+
+</div>
+
+
+<script src="../js/admin/admins.js"></script>
+
+</body>
+</html>

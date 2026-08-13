@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Turnirlar | Admin</title>
+
+<link rel="stylesheet" href="../css/admin.css">
+<link rel="stylesheet" href="../css/responsive.css">
+
+</head>
+
+<body>
+
+<div class="admin-layout">
+
+<aside class="sidebar">
+
+<a href="index.html" class="admin-logo">
+🎮 PLAYSTATION
+<span>ADMIN</span>
+</a>
+
+<nav>
+
+<a href="index.html">📊 Dashboard</a>
+<a href="users.html">👥 Foydalanuvchilar</a>
+<a href="promo.html">🎟️ Promo-kodlar</a>
+<a href="games.html">🎮 O‘yinlar</a>
+
+<a href="tournaments.html" class="active">
+🏆 Turnirlar
+</a>
+
+<a href="admins.html">🛡️ Adminlar</a>
+<a href="settings.html">⚙️ Sozlamalar</a>
+
+</nav>
+
+</aside>
+
+
+<main class="admin-main">
+
+<header class="admin-header">
+
+<div>
+
+<span>TURNIRLAR</span>
+
+<h1>
+Turnirlar
+</h1>
+
+</div>
+
+</header>
+
+
+<section class="admin-section">
+
+<h2>
+Yangi turnir
+</h2>
+
+<div class="form-grid">
+
+<input
+    id="tournamentName"
+    placeholder="Turnir nomi"
+>
+
+<input
+    id="tournamentDate"
+    type="date"
+>
+
+<input
+    id="tournamentPrize"
+    placeholder="Mukofot"
+>
+
+<button id="createTournament">
+    + Turnir yaratish
+</button>
+
+</div>
+
+</section>
+
+
+<section class="admin-section">
+
+<h2>
+Turnirlar ro‘yxati
+</h2>
+
+<div id="tournamentList">
+
+<p class="empty">
+Hozircha turnir mavjud emas.
+</p>
+
+</div>
+
+</section>
+
+</main>
+
+</div>
+
+
+<script src="../js/admin/tournaments.js"></script>
+
+</body>
+</html>

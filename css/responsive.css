@@ -1,0 +1,118 @@
+@media (max-width: 1000px) {
+
+    .stats-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+    .quick-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+    .settings-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    .sidebar {
+        width: 70px;
+
+        padding: 15px 8px;
+    }
+
+    .admin-logo {
+        text-align: center;
+
+        font-size: 0;
+    }
+
+    .admin-logo:first-letter {
+        font-size: 20px;
+    }
+
+    .admin-logo span {
+        display: none;
+    }
+
+    .sidebar nav a {
+        text-align: center;
+
+        font-size: 0;
+
+        padding: 12px 5px;
+    }
+
+    .sidebar nav a::first-letter {
+        font-size: 18px;
+    }
+
+    .back-site {
+        display: none;
+    }
+
+    .admin-main {
+        width: calc(100% - 70px);
+
+        margin-left: 70px;
+
+        padding: 20px 12px;
+    }
+
+    .admin-header h1 {
+        font-size: 22px;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr 1fr;
+
+        gap: 8px;
+    }
+
+    .stat-card {
+        padding: 15px;
+    }
+
+    .stat-card strong {
+        font-size: 22px;
+    }
+
+    .games-admin-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+@media (max-width: 450px) {
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .quick-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    .coin-actions {
+        flex-wrap: wrap;
+    }
+
+}

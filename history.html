@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Tarix | PlayStation Club</title>
+
+    <link rel="stylesheet" href="css/history.css">
+</head>
+
+<body>
+
+    <div class="bg-glow glow-one"></div>
+    <div class="bg-glow glow-two"></div>
+
+
+    <!-- HEADER -->
+
+    <header class="history-header">
+
+        <a href="profile.html" class="logo">
+            <span>🎮</span>
+            PLAYSTATION
+            <strong>CLUB</strong>
+        </a>
+
+        <div class="header-right">
+
+            <div class="coin-balance">
+                🪙
+                <span id="headerCoins">120</span>
+            </div>
+
+            <a href="profile.html" class="profile-btn">
+                👤
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- MAIN -->
+
+    <main class="history-container">
+
+
+        <!-- TITLE -->
+
+        <section class="page-title">
+
+            <span>ACTIVITY</span>
+
+            <h1>
+                Faoliyat
+                <strong>tarixi</strong>
+            </h1>
+
+            <p>
+                Hisobingizdagi barcha operatsiyalar.
+            </p>
+
+        </section>
+
+
+        <!-- STATISTICS -->
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+
+                <div class="stat-icon">
+                    🪙
+                </div>
+
+                <div>
+
+                    <p>
+                        Jami olingan
+                    </p>
+
+                    <h2 id="totalEarned">
+                        +220
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon">
+                    🎮
+                </div>
+
+                <div>
+
+                    <p>
+                        O‘ynalgan vaqt
+                    </p>
+
+                    <h2 id="totalTime">
+                        3 soat
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon">
+                    🎟️
+                </div>
+
+                <div>
+
+                    <p>
+                        Promokodlar
+                    </p>
+
+                    <h2 id="totalPromos">
+                        2
+                    </h2>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FILTER -->
+
+        <section class="filter-section">
+
+            <button
+                class="filter-btn active"
+                data-filter="all"
+            >
+                Barchasi
+            </button>
+
+            <button
+                class="filter-btn"
+                data-filter="game"
+            >
+                🎮 O‘yin
+            </button>
+
+            <button
+                class="filter-btn"
+                data-filter="promo"
+            >
+                🎟️ Promokod
+            </button>
+
+            <button
+                class="filter-btn"
+                data-filter="bonus"
+            >
+                🎁 Bonus
+            </button>
+
+        </section>
+
+
+        <!-- HISTORY LIST -->
+
+        <section class="history-list" id="historyList">
+
+
+            <!-- GAME -->
+
+            <article
+                class="history-item"
+                data-type="game"
+            >
+
+                <div class="history-icon game">
+                    🎮
+                </div>
+
+                <div class="history-info">
+
+                    <h3>
+                        1 soatlik o‘yin
+                    </h3>
+
+                    <p>
+                        PlayStation #1
+                    </p>
+
+                    <span>
+                        13-avgust, 2026 • 18:30
+                    </span>
+
+                </div>
+
+                <div class="history-amount negative">
+                    -100 🪙
+                </div>
+
+            </article>
+
+
+            <!-- PROMO -->
+
+            <article
+                class="history-item"
+                data-type="promo"
+            >
+ <div class="history-icon promo">
+                    🎟️
+                </div>
+
+                <div class="history-info">
+
+                    <h3>
+                        Promokod
+                    </h3>
+
+                    <p>
+                        Promo kod faollashtirildi
+                    </p>
+
+                    <span>
+                        13-avgust, 2026 • 17:20
+                    </span>
+
+                </div>
+
+                <div class="history-amount positive">
+                    +20 🪙
+                </div>
+
+            </article>
+
+
+            <!-- BONUS -->
+
+            <article
+                class="history-item"
+                data-type="bonus"
+            >
+
+                <div class="history-icon bonus">
+                    🎁
+                </div>
+
+                <div class="history-info">
+
+                    <h3>
+                        Yakshanba bonus
+                    </h3>
+
+                    <p>
+                        Doimiy mijoz bonusi
+                    </p>
+
+                    <span>
+                        10-avgust, 2026 • 14:00
+                    </span>
+
+                </div>
+
+                <div class="history-amount positive">
+                    +200 🪙
+                </div>
+
+            </article>
+
+
+            <!-- GAME -->
+
+            <article
+                class="history-item"
+                data-type="game"
+            >
+
+                <div class="history-icon game">
+                    🎮
+                </div>
+
+                <div class="history-info">
+
+                    <h3>
+                        2 soatlik o‘yin
+                    </h3>
+
+                    <p>
+                        PlayStation #2
+                    </p>
+
+                    <span>
+                        9-avgust, 2026 • 16:10
+                    </span>
+
+                </div>
+
+                <div class="history-amount negative">
+                    -160 🪙
+                </div>
+
+            </article>
+
+
+        </section>
+
+
+        <!-- EMPTY -->
+
+        <div
+            class="empty-state"
+            id="emptyState"
+        >
+
+            <div>
+                📭
+            </div>
+
+            <h3>
+                Tarix topilmadi
+            </h3>
+
+            <p>
+                Bu turdagi faoliyat hali mavjud emas.
+            </p>
+
+        </div>
+
+
+        <a
+            href="profile.html"
+            class="back-profile"
+        >
+            ← Profilga qaytish
+        </a>
+
+    </main>
+
+
+    <script src="js/history.js"></script>
+
+</body>
+
+</html>

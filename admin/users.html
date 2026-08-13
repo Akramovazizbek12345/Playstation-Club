@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Foydalanuvchilar | Admin</title>
+
+    <link rel="stylesheet" href="../css/admin.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+
+</head>
+
+<body>
+
+<div class="admin-layout">
+
+<aside class="sidebar">
+
+    <a href="index.html" class="admin-logo">
+        🎮 PLAYSTATION
+        <span>ADMIN</span>
+    </a>
+
+    <nav>
+
+        <a href="index.html">📊 Dashboard</a>
+
+        <a href="users.html" class="active">
+            👥 Foydalanuvchilar
+        </a>
+
+        <a href="promo.html">🎟️ Promo-kodlar</a>
+
+        <a href="games.html">🎮 O‘yinlar</a>
+
+        <a href="tournaments.html">🏆 Turnirlar</a>
+
+        <a href="admins.html">🛡️ Adminlar</a>
+
+        <a href="settings.html">⚙️ Sozlamalar</a>
+
+    </nav>
+
+</aside>
+
+
+<main class="admin-main">
+
+<header class="admin-header">
+
+    <div>
+
+        <span>ADMIN PANEL</span>
+
+        <h1>
+            Foydalanuvchilar
+        </h1>
+
+    </div>
+
+</header>
+
+
+<section class="admin-section">
+
+    <div class="search-box">
+
+        <input
+            type="search"
+            id="userSearch"
+            placeholder="Ism yoki telefon orqali qidirish..."
+        >
+
+        <button id="searchBtn">
+            🔍 Qidirish
+        </button>
+
+    </div>
+
+
+    <div class="table-wrapper">
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>Ism</th>
+                    <th>Telefon</th>
+                    <th>Tangalar</th>
+                    <th>Holat</th>
+                    <th>Amal</th>
+                </tr>
+
+            </thead>
+
+            <tbody id="usersTable">
+
+                <tr>
+                    <td colspan="5">
+                        Ma’lumot yuklanmoqda...
+                    </td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+
+</main>
+
+</div>
+
+
+<script src="../js/admin/users.js"></script>
+
+</body>
+</html>

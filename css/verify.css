@@ -1,0 +1,420 @@
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+
+    background: #05050a;
+
+    color: #ffffff;
+
+    font-family: Arial, sans-serif;
+
+    overflow-x: hidden;
+}
+
+
+/* =========================
+   BACKGROUND
+========================= */
+
+.glow {
+    position: fixed;
+
+    width: 350px;
+    height: 350px;
+
+    border-radius: 50%;
+
+    filter: blur(120px);
+
+    opacity: 0.3;
+
+    pointer-events: none;
+}
+
+.glow-1 {
+    top: -150px;
+    left: -100px;
+
+    background: #7c3cff;
+}
+
+.glow-2 {
+    right: -150px;
+    bottom: -100px;
+
+    background: #00c8ff;
+}
+
+
+/* =========================
+   PAGE
+========================= */
+
+.verify-page {
+    min-height: 100vh;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+}
+
+
+/* =========================
+   CARD
+========================= */
+
+.verify-card {
+    width: 100%;
+    max-width: 440px;
+
+    padding: 45px 40px;
+
+    border-radius: 28px;
+
+    background: rgba(255, 255, 255, 0.045);
+
+    border: 1px solid rgba(255, 255, 255, 0.1);
+
+    backdrop-filter: blur(25px);
+
+    box-shadow:
+        0 30px 100px rgba(0, 0, 0, 0.5);
+
+    text-align: center;
+
+    animation: cardEnter 0.7s ease;
+}
+
+@keyframes cardEnter {
+
+    from {
+        opacity: 0;
+        transform: translateY(30px) scale(0.97);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+
+}
+
+
+/* =========================
+   LOGO
+========================= */
+
+.logo {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    font-size: 18px;
+
+    font-weight: 800;
+
+    margin-bottom: 35px;
+}
+
+.logo span {
+    font-size: 27px;
+}
+
+.logo strong {
+    color: #7c3cff;
+}
+
+
+/* =========================
+   SMS ICON
+========================= */
+
+.sms-icon {
+    width: 75px;
+    height: 75px;
+
+    margin: 0 auto 25px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 22px;
+
+    background: rgba(124, 60, 255, 0.12);
+
+    border: 1px solid rgba(124, 60, 255, 0.25);
+
+    font-size: 32px;
+
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+
+    0%, 100% {
+        box-shadow: 0 0 0 0 rgba(124, 60, 255, 0.2);
+    }
+
+    50% {
+        box-shadow: 0 0 0 15px rgba(124, 60, 255, 0);
+    }
+
+}
+
+
+/* =========================
+   TITLE
+========================= */
+
+.verify-title h1 {
+    font-size: 30px;
+
+    margin-bottom: 12px;
+}
+
+.verify-title p {
+    color: #888;
+
+    font-size: 14px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================
+   PHONE
+========================= */
+
+.phone-number {
+    display: inline-block;
+
+    margin: 20px 0;
+
+    padding: 9px 15px;
+
+    border-radius: 30px;
+
+    background: rgba(255, 255, 255, 0.05);
+
+    color: #bba6ff;
+
+    font-size: 13px;
+}
+
+
+/* =========================
+   OTP
+========================= */
+
+.otp-container {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 9px;
+
+    margin: 10px 0 25px;
+}
+
+.otp-input {
+    width: 50px;
+    height: 58px;
+
+    border-radius: 13px;
+
+    border: 1px solid rgba(255, 255, 255, 0.1);
+
+    background: rgba(0, 0, 0, 0.25);
+
+    color: #ffffff;
+
+    outline: none;
+
+    text-align: center;
+
+    font-size: 22px;
+
+    font-weight: 700;
+
+    transition: 0.25s;
+}
+
+.otp-input:focus {
+    border-color: #7c3cff;
+
+    box-shadow:
+        0 0 0 4px rgba(124, 60, 255, 0.1);
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================
+   BUTTON
+========================= */
+
+.verify-btn {
+    width: 100%;
+    height: 57px;
+
+    border: none;
+
+    border-radius: 14px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #7c3cff,
+            #5421d4
+        );
+
+    color: #ffffff;
+
+    font-size: 15px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.verify-btn span {
+    margin-left: 8px;
+
+    font-size: 20px;
+
+    transition: 0.3s;
+}
+
+.verify-btn:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 15px 40px rgba(124, 60, 255, 0.35);
+}
+.verify-btn:hover span {
+    margin-left: 14px;
+}
+
+
+/* =========================
+   RESEND
+========================= */
+
+.resend-area {
+    margin-top: 25px;
+}
+
+.resend-area p {
+    display: inline;
+
+    color: #666;
+
+    font-size: 13px;
+}
+
+#resendBtn {
+    border: none;
+
+    background: transparent;
+
+    color: #7c3cff;
+
+    font-size: 13px;
+
+    cursor: pointer;
+
+    margin-left: 5px;
+}
+
+#resendBtn:disabled {
+    color: #555;
+
+    cursor: not-allowed;
+}
+
+
+/* =========================
+   CHANGE NUMBER
+========================= */
+
+.change-number {
+    display: block;
+
+    margin-top: 25px;
+
+    color: #777;
+
+    text-decoration: none;
+
+    font-size: 13px;
+
+    transition: 0.3s;
+}
+
+.change-number:hover {
+    color: #ffffff;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 500px) {
+
+    .verify-page {
+        padding: 15px;
+    }
+
+    .verify-card {
+        padding: 35px 20px;
+
+        border-radius: 22px;
+    }
+
+    .verify-title h1 {
+        font-size: 27px;
+    }
+
+    .otp-container {
+        gap: 6px;
+    }
+
+    .otp-input {
+        width: 43px;
+        height: 53px;
+    }
+
+}
+
+@media (max-width: 360px) {
+
+    .otp-input {
+        width: 39px;
+        height: 50px;
+    }
+
+    .otp-container {
+        gap: 5px;
+    }
+
+}

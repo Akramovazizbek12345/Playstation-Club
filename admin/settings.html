@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sozlamalar | Admin</title>
+
+<link rel="stylesheet" href="../css/admin.css">
+<link rel="stylesheet" href="../css/responsive.css">
+
+</head>
+
+<body>
+
+<div class="admin-layout">
+
+<aside class="sidebar">
+
+<a href="index.html" class="admin-logo">
+🎮 PLAYSTATION
+<span>ADMIN</span>
+</a>
+
+<nav>
+
+<a href="index.html">📊 Dashboard</a>
+<a href="users.html">👥 Foydalanuvchilar</a>
+<a href="promo.html">🎟️ Promo-kodlar</a>
+<a href="games.html">🎮 O‘yinlar</a>
+<a href="tournaments.html">🏆 Turnirlar</a>
+<a href="admins.html">🛡️ Adminlar</a>
+
+<a href="settings.html" class="active">
+⚙️ Sozlamalar
+</a>
+
+</nav>
+
+</aside>
+
+
+<main class="admin-main">
+
+<header class="admin-header">
+
+<div>
+
+<span>SYSTEM</span>
+
+<h1>
+Sozlamalar
+</h1>
+
+</div>
+
+</header>
+
+
+<section class="settings-grid">
+
+<div class="setting-card">
+
+<h2>
+🎮 O‘yin narxlari
+</h2>
+
+<label>
+1 soat — tanga
+</label>
+
+<input
+    id="oneHourPrice"
+    type="number"
+    value="100"
+>
+
+<label>
+2 soat — tanga
+</label>
+
+<input
+    id="twoHourPrice"
+    type="number"
+    value="160"
+>
+
+<button id="savePrices">
+    Saqlash
+</button>
+
+</div>
+
+
+<div class="setting-card">
+
+<h2>
+🎟️ Promo sozlamalari
+</h2>
+
+<label>
+Promo-kod bonusi
+</label>
+
+<input
+    id="promoBonus"
+    type="number"
+    value="20"
+>
+
+<button id="savePromo">
+    Saqlash
+</button>
+
+</div>
+
+
+<div class="setting-card">
+
+<h2>
+🏆 Turnir mukofoti
+</h2>
+
+<label>
+G‘olibga bepul vaqt
+</label>
+
+<input
+    id="winnerHours"
+    type="number"
+    value="2"
+>
+
+<button id="saveTournament">
+    Saqlash
+</button>
+
+</div>
+
+</section>
+
+</main>
+
+</div>
+
+
+<script src="../js/admin/settings.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Kirish | PlayStation Club</title>
+
+    <link rel="stylesheet" href="css/login.css">
+</head>
+
+<body>
+
+    <!-- Background -->
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+
+    <main class="login-page">
+
+        <div class="login-card">
+
+            <!-- Logo -->
+            <a href="index.html" class="logo">
+                <span>🎮</span>
+                PLAYSTATION
+                <strong>CLUB</strong>
+            </a>
+
+            <!-- Title -->
+            <div class="login-title">
+                <h1>Xush kelibsiz!</h1>
+
+                <p>
+                    PlayStation Club hisobingizga kiring
+                </p>
+            </div>
+
+            <!-- Phone form -->
+            <form id="phoneForm">
+
+                <label for="phone">
+                    Telefon raqami
+                </label>
+
+                <div class="phone-input">
+
+                    <span class="country">
+                        +998
+                    </span>
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        placeholder="90 123 45 67"
+                        maxlength="12"
+                        autocomplete="tel"
+                        required
+                    >
+
+                </div>
+
+                <p class="input-help">
+                    Telefon raqamingizga SMS orqali
+                    tasdiqlash kodi yuboriladi.
+                </p>
+
+                <button
+                    type="submit"
+                    class="login-submit"
+                >
+                    <span>Kodni yuborish</span>
+                    <span class="arrow">→</span>
+                </button>
+
+            </form>
+
+            <!-- Security -->
+            <div class="security">
+
+                <span>🔐</span>
+
+                <p>
+                    Telefon raqamingiz xavfsiz
+                    himoyalanadi.
+                </p>
+
+            </div>
+
+            <!-- Back -->
+            <a href="index.html" class="back-home">
+                ← Bosh sahifaga qaytish
+            </a>
+
+        </div>
+
+    </main>
+
+    <script src="js/auth.js"></script>
+
+</body>
+</html>

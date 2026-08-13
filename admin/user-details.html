@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+>
+
+<title>Foydalanuvchi | Admin</title>
+
+<link rel="stylesheet" href="../css/admin.css">
+<link rel="stylesheet" href="../css/responsive.css">
+
+</head>
+
+<body>
+
+<div class="admin-layout">
+
+<aside class="sidebar">
+
+    <a href="index.html" class="admin-logo">
+        🎮 PLAYSTATION
+        <span>ADMIN</span>
+    </a>
+
+    <nav>
+
+        <a href="index.html">📊 Dashboard</a>
+        <a href="users.html">👥 Foydalanuvchilar</a>
+        <a href="promo.html">🎟️ Promo-kodlar</a>
+        <a href="games.html">🎮 O‘yinlar</a>
+        <a href="tournaments.html">🏆 Turnirlar</a>
+        <a href="admins.html">🛡️ Adminlar</a>
+        <a href="settings.html">⚙️ Sozlamalar</a>
+
+    </nav>
+
+</aside>
+
+
+<main class="admin-main">
+
+<header class="admin-header">
+
+    <div>
+
+        <span>FOYDALANUVCHI</span>
+
+        <h1 id="userName">
+            Foydalanuvchi
+        </h1>
+
+    </div>
+
+</header>
+
+
+<section class="profile-admin-card">
+
+    <div class="big-avatar">
+        👤
+    </div>
+
+    <div>
+
+        <h2 id="detailName">
+            —
+        </h2>
+
+        <p id="detailPhone">
+            —
+        </p>
+
+    </div>
+
+</section>
+
+
+<section class="stats-grid">
+
+    <div class="stat-card">
+
+        <span>🪙 TANGALAR</span>
+
+        <strong id="detailCoins">
+            0
+        </strong>
+
+    </div>
+
+
+    <div class="stat-card">
+
+        <span>🎮 O‘YIN VAQTI</span>
+
+        <strong id="detailHours">
+            0
+        </strong>
+
+    </div>
+
+
+    <div class="stat-card">
+
+        <span>🏆 TURNIRLAR</span>
+
+        <strong id="detailTournaments">
+            0
+        </strong>
+
+    </div>
+
+</section>
+
+
+<section class="admin-section">
+
+    <h2>
+        Tanga boshqaruvi
+    </h2>
+
+    <div class="coin-actions">
+
+        <input
+            type="number"
+            id="coinAmount"
+            placeholder="Tanga miqdori"
+            min="1"
+        >
+
+        <button id="addCoins">
+            + Tanga
+        </button>
+
+        <button id="removeCoins">
+            − Tanga
+        </button>
+
+    </div>
+
+</section>
+
+</main>
+
+</div>
+
+
+<script src="../js/admin/user-details.js"></script>
+
+</body>
+</html>
