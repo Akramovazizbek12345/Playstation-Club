@@ -90,3 +90,22 @@ function loadDashboard() {
 
 
 loadDashboard();
+
+async function loadDashboard() {
+
+    const admin = await checkAdmin();
+
+    if (!admin) return;
+
+    console.log(
+        "Admin:",
+        admin.full_name
+    );
+
+    console.log(
+        "Super admin:",
+        admin.is_super_admin
+    );
+}
+
+loadDashboard();

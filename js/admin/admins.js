@@ -84,3 +84,35 @@ addAdmin.addEventListener(
 
     }
 );
+async function checkAdmin() {
+
+    const {
+        data: { user },
+        error: authError
+    } = await supabaseClient.auth.getUser();
+
+    if (authError || !user) {
+        window.location.href = "../login.html";
+        return null;
+    }
+
+    const { data: admin, error } =
+        await supabaseClient
+            .from("admins")
+            .select("id, full_name, phone, is_super_admin")
+            .eq("id", user.id)
+            .maybeSingle();
+
+    if (error) {
+        console.error(error);
+        window.location.href = "../index.html";
+        return null;
+    }
+
+    if (!admin) {
+        window.location.href = "../index.html";
+        return null;
+    }
+
+    return admin;
+}

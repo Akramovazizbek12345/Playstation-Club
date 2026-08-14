@@ -13,9 +13,9 @@
 const APP_CONFIG = {
 
     SUPABASE_URL:
-        "YOUR_SUPABASE_URL",
+        "https://qjkukvdzkuseryqmwaqg.supabase.cosb_publishable_Mif0UzH0pwhhiRYs2s3Hmg_09xmDLnT",
 
     SUPABASE_ANON_KEY:
-        "YOUR_SUPABASE_ANON_KEY"
+        "sb_publishable_Mif0UzH0pwhhiRYs2s3Hmg_09xmDLnT"
 
 };

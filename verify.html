@@ -146,8 +146,34 @@
 
     </main>
 
+<script>
+    async function sendOTP(phone) {
 
+    const { error } =
+        await supabaseClient.auth.signInWithOtp({
+            phone: phone
+        });
+
+    if (error) {
+        console.error(error);
+        alert("SMS yuborishda xatolik!");
+        return;
+    }
+
+    localStorage.setItem(
+        "login_phone",
+        phone
+    );
+
+    window.location.href =
+        "verify.html";
+}
+</script>
     <script src="js/verify.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script src="js/config.js"></script>
+<script src="js/supabase.js"></script>
 
 </body>
 </html>
